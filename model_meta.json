@@ -1,0 +1,1 @@
+{"features": ["ghi_lag1", "ghi_lag2", "ghi_lag3", "ghi_lag7", "temp_prev", "rh_prev", "rain_prev", "doy_sin", "doy_cos", "loc_code"], "cities": {"Anuradhapura": 0, "Colombo": 1, "Hambantota": 2, "Jaffna": 3, "Kandy": 4}}
